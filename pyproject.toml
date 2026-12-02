@@ -1,0 +1,27 @@
+[project]
+name = "strands-test"
+version = "0.1.0"
+description = "Pizza dough assistant CLI built on Strands Agents and a local Ollama model"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["strands", "agents", "llm", "ollama", "pizza"]
+authors = [
+    { name = "Gareth", email = "gareth.w.owen@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ollama>=0.6.4",
+    "python-dotenv>=1.2.4",
+    "strands-agents>=1.68.0",
+]
+
+[project.scripts]
+strands-test = "strands_test:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
